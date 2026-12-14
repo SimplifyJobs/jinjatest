@@ -33,7 +33,7 @@ dev = [
     "pytest>=9.0.2,<9.3.0",
     "pyyaml>=6.0.2,<7.0.0",
     "ruff>=0.14.13,<0.18.0",
-    "ty==0.0.95",
+    "ty==1.4.0",
 ]
 
 [project.entry-points.pytest11]
